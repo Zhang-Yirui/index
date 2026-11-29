@@ -1,4 +1,4 @@
-window.onload = () => {console.log('二〇二六年 十月(大) 廿一 星期日 丙午(马)年 己亥月 丁未日 丁未时 小雪 距离大雪还有-22天');}
+window.onload = () => {console.log('二〇二六年 十月(大) 廿一 星期日 丙午(马)年 己亥月 丁未日 壬子时 小雪 距离大雪还有-22天');}
 window.addEventListener('load', () => {
     $('h1').addClass('ready');
     $('.bio').addClass('ready');
